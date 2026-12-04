@@ -2,11 +2,11 @@
   "/*404": [
     {
       "type": "script",
-      "href": "/assets/_...404_-d3b2debe.js"
+      "href": "/assets/_...404_-4a38405f.js"
     },
     {
       "type": "script",
-      "href": "/assets/entry-client-0609c771.js"
+      "href": "/assets/entry-client-9f47c4b8.js"
     },
     {
       "type": "style",
@@ -16,11 +16,11 @@
   "/cv/": [
     {
       "type": "script",
-      "href": "/assets/index-75d5de5c.js"
+      "href": "/assets/index-85a9fb77.js"
     },
     {
       "type": "script",
-      "href": "/assets/entry-client-0609c771.js"
+      "href": "/assets/entry-client-9f47c4b8.js"
     },
     {
       "type": "style",
@@ -28,17 +28,17 @@
     },
     {
       "type": "script",
-      "href": "/assets/PageHeader-bb748047.js"
+      "href": "/assets/PageHeader-c56c48b9.js"
     }
   ],
   "/fun": [
     {
       "type": "script",
-      "href": "/assets/fun-932eb921.js"
+      "href": "/assets/fun-74974a24.js"
     },
     {
       "type": "script",
-      "href": "/assets/entry-client-0609c771.js"
+      "href": "/assets/entry-client-9f47c4b8.js"
     },
     {
       "type": "style",
@@ -46,17 +46,17 @@
     },
     {
       "type": "script",
-      "href": "/assets/PageHeader-bb748047.js"
+      "href": "/assets/PageHeader-c56c48b9.js"
     }
   ],
   "/": [
     {
       "type": "script",
-      "href": "/assets/index-1fce8e52.js"
+      "href": "/assets/index-0aa7da97.js"
     },
     {
       "type": "script",
-      "href": "/assets/entry-client-0609c771.js"
+      "href": "/assets/entry-client-9f47c4b8.js"
     },
     {
       "type": "style",
@@ -64,21 +64,21 @@
     },
     {
       "type": "script",
-      "href": "/assets/NewsItem-32c0091c.js"
+      "href": "/assets/NewsItem-b6b20c12.js"
     },
     {
       "type": "script",
-      "href": "/assets/research-703d3660.js"
+      "href": "/assets/research-00314732.js"
     }
   ],
   "/news": [
     {
       "type": "script",
-      "href": "/assets/news-ea9c033d.js"
+      "href": "/assets/news-c8894624.js"
     },
     {
       "type": "script",
-      "href": "/assets/entry-client-0609c771.js"
+      "href": "/assets/entry-client-9f47c4b8.js"
     },
     {
       "type": "style",
@@ -86,21 +86,21 @@
     },
     {
       "type": "script",
-      "href": "/assets/NewsItem-32c0091c.js"
+      "href": "/assets/NewsItem-b6b20c12.js"
     },
     {
       "type": "script",
-      "href": "/assets/PageHeader-bb748047.js"
+      "href": "/assets/PageHeader-c56c48b9.js"
     }
   ],
   "/research": [
     {
       "type": "script",
-      "href": "/assets/research-3b1e5a3f.js"
+      "href": "/assets/research-cd8f0a82.js"
     },
     {
       "type": "script",
-      "href": "/assets/entry-client-0609c771.js"
+      "href": "/assets/entry-client-9f47c4b8.js"
     },
     {
       "type": "style",
@@ -108,21 +108,21 @@
     },
     {
       "type": "script",
-      "href": "/assets/PageHeader-bb748047.js"
+      "href": "/assets/PageHeader-c56c48b9.js"
     },
     {
       "type": "script",
-      "href": "/assets/research-703d3660.js"
+      "href": "/assets/research-00314732.js"
     }
   ],
   "/teaching": [
     {
       "type": "script",
-      "href": "/assets/teaching-54be0437.js"
+      "href": "/assets/teaching-81e55c44.js"
     },
     {
       "type": "script",
-      "href": "/assets/entry-client-0609c771.js"
+      "href": "/assets/entry-client-9f47c4b8.js"
     },
     {
       "type": "style",
@@ -130,13 +130,13 @@
     },
     {
       "type": "script",
-      "href": "/assets/PageHeader-bb748047.js"
+      "href": "/assets/PageHeader-c56c48b9.js"
     }
   ],
   "entry-client": [
     {
       "type": "script",
-      "href": "/assets/entry-client-0609c771.js"
+      "href": "/assets/entry-client-9f47c4b8.js"
     },
     {
       "type": "style",

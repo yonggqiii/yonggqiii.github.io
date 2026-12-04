@@ -68,20 +68,20 @@
     "/assets/Geist-SemiBold-45ab21f6.woff2"
   ],
   "node_modules/solid-start/server/components/HttpStatusCode.tsx": [
-    "/assets/_...404_-d3b2debe.js"
+    "/assets/_...404_-4a38405f.js"
   ],
   "node_modules/solid-start/server/types.tsx": [
     "/assets/Geist-Regular-b497f5ad.woff2",
     "/assets/Geist-SemiBold-45ab21f6.woff2"
   ],
   "src/components/DatalogFixedPoint.tsx": [
-    "/assets/index-1fce8e52.js"
+    "/assets/index-0aa7da97.js"
   ],
   "src/components/FixedPoint.tsx": [
-    "/assets/index-1fce8e52.js"
+    "/assets/index-0aa7da97.js"
   ],
   "src/components/FixedPointExplorations.tsx": [
-    "/assets/index-1fce8e52.js"
+    "/assets/index-0aa7da97.js"
   ],
   "src/components/Footer.tsx": [
     "/assets/Geist-Regular-b497f5ad.woff2",
@@ -100,32 +100,32 @@
     "/assets/Geist-SemiBold-45ab21f6.woff2"
   ],
   "src/components/NewsItem.tsx": [
-    "/assets/NewsItem-32c0091c.js"
+    "/assets/NewsItem-b6b20c12.js"
   ],
   "src/components/PageHeader.tsx": [
-    "/assets/PageHeader-bb748047.js"
+    "/assets/PageHeader-c56c48b9.js"
   ],
   "src/components/Publication.tsx": [
-    "/assets/research-703d3660.js"
+    "/assets/research-00314732.js"
   ],
   "src/components/ThemeToggle.tsx": [
     "/assets/Geist-Regular-b497f5ad.woff2",
     "/assets/Geist-SemiBold-45ab21f6.woff2"
   ],
   "src/data/courses.ts": [
-    "/assets/teaching-54be0437.js"
+    "/assets/teaching-81e55c44.js"
   ],
   "src/data/cv.ts": [
-    "/assets/index-75d5de5c.js"
+    "/assets/index-85a9fb77.js"
   ],
   "src/data/datalog.ts": [
-    "/assets/index-1fce8e52.js"
+    "/assets/index-0aa7da97.js"
   ],
   "src/data/news.tsx": [
-    "/assets/NewsItem-32c0091c.js"
+    "/assets/NewsItem-b6b20c12.js"
   ],
   "src/data/research.ts": [
-    "/assets/research-703d3660.js"
+    "/assets/research-00314732.js"
   ],
   "src/entry-client.tsx": [
     "/assets/Geist-Regular-b497f5ad.woff2",
@@ -140,24 +140,24 @@
     "/assets/Geist-SemiBold-45ab21f6.woff2"
   ],
   "src/routes/[...404].tsx": [
-    "/assets/_...404_-d3b2debe.js"
+    "/assets/_...404_-4a38405f.js"
   ],
   "src/routes/cv/index.tsx": [
-    "/assets/index-75d5de5c.js"
+    "/assets/index-85a9fb77.js"
   ],
   "src/routes/fun.tsx": [
-    "/assets/fun-932eb921.js"
+    "/assets/fun-74974a24.js"
   ],
   "src/routes/index.tsx": [
-    "/assets/index-1fce8e52.js"
+    "/assets/index-0aa7da97.js"
   ],
   "src/routes/news.tsx": [
-    "/assets/news-ea9c033d.js"
+    "/assets/news-c8894624.js"
   ],
   "src/routes/research.tsx": [
-    "/assets/research-3b1e5a3f.js"
+    "/assets/research-cd8f0a82.js"
   ],
   "src/routes/teaching.tsx": [
-    "/assets/teaching-54be0437.js"
+    "/assets/teaching-81e55c44.js"
   ]
 }
