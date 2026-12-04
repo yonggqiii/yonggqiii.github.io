@@ -13,6 +13,21 @@ export type ResearchWork = {
 
 export const research: ResearchWork[] = [
   {
+    id: "fixen",
+    title: "Fixen: A Fixed-Point-Oriented Programming Language with Subsumption, Priorities and Phases",
+    authors: ["Yong Qi Foo", "Luka Janjić", "Brian Sze Kai Cheong", "Ken Jin Ooi", "Weili Fu", "Michael D. Adams"],
+    venue: "Under review",
+    category: "publication",
+    summary: "A language for expressing work-list algorithms concisely, with explicit control over redundant facts, evaluation order, and phases of computation.",
+    abstract: "Fixed-point-oriented programming simplifies the work-queue algorithms that appear in graph algorithms, static analysis, parsing, and distributed systems. Fixen introduces generalized fact subsumption, rule-instance priorities, and phases of execution. We demonstrate these features through graph-distance algorithms and the composition of static analyses via a reduced product. A formal semantics specifies the language, and benchmarks of the implementation, which compiles to Haskell, show that priorities improve performance by 7× on average, and up to 30×.",
+    topics: ["Fixed-Point-Oriented Programming", "Language design", "Logic programming"],
+    links: [
+      { label: "FPOP white paper", href: "https://arxiv.org/abs/2507.21439" },
+      { label: "ACM SRC paper", href: "https://src.acm.org/binaries/content/assets/src/2026/new-icfp_-g_.pdf" },
+      { label: "Language Documentation", href: "https://fixen-lang.org/" }
+    ],
+  },
+  {
     id: "lr-ai-ll",
     title: "LR Parsing Is an Abstract Interpretation of LL Parsing",
     venue: "POPL",
@@ -22,7 +37,10 @@ export const research: ResearchWork[] = [
     summary: "We show that LR parsing (not recognition) is an abstract interpretation of LL parsing, and use these results to show the correspondence of (deterministic) LR parse traces and LL parse traces.",
     abstract: "LR and LL parsing are traditionally presented as opposing strategies: LR parsers proceed bottom-up by shifting terminals and reducing completed right-hand sides, while LL parsers proceed top-down by predicting productions. This operational distinction obscures a deeper relationship between the two. We show that LR parsing is an abstract interpretation of LL parsing. LL parser configurations can be abstracted to LR parser configurations by forgetting the explicit top-down call structure and retaining the viable prefix tracked by LR parsing. Conversely, LR parser configurations can be concretized to the set of LL configurations that abstract to it. Lifting these functions to sets of configurations yields a Galois connection, making precise how LR configurations are abstractions of LL configurations. We further show that LL and LR parse traces correspond: LL calls are accounted for by LR closure, LL matches correspond to LR shifts, and LL returns (an operation in LL parsing and not LL recognition) correspond to LR reductions. This explains how LR parsers can defer production choices that LL parsers must make eagerly, while also recovering the top-down context hidden inside LR states. Besides clarifying the semantic relationship between LL and LR parsing, our framework provides a procedure for reconstructing LL-style explanations from LR parser states, which has applications to parser debugging and syntax-error reporting.",
     topics: ["Parsing", "Abstract Interpretation"],
-    links: [],
+    links: [{ label: "Preprint", href: "https://www.comp.nus.edu.sg/~bskch/files/papers/lr-abstract-interpretation-ll-preprint.pdf" },
+    { label: "DOI", href: "https://doi.org/10.1145/3871755" }
+
+    ],
   },
   {
     id: "class-dictionary-specialization",
@@ -58,7 +76,7 @@ export const research: ResearchWork[] = [
   {
     id: "fpop-wp",
     title: "Fixed-Point-Oriented Programming: A Concise and Elegant Paradigm",
-    authors: ["Yong Qi Foo", "Brian Sze-Kai Cheong", "Michael D. Adams"],
+    authors: ["Yong Qi Foo", "Brian Sze Kai Cheong", "Michael D. Adams"],
     venue: "arXiv",
     year: "2025",
     category: "publication",
@@ -68,21 +86,6 @@ export const research: ResearchWork[] = [
     links: [
       { label: "Preprint", href: "https://arxiv.org/abs/2507.21439" },
       { label: "DOI", href: "https://doi.org/10.48550/arXiv.2507.21439" },
-    ],
-  },
-  {
-    id: "fixen",
-    title: "Fixen: A Fixed-Point-Oriented Programming Language with Subsumption, Priorities and Phases",
-    authors: ["Yong Qi Foo", "Luka Janjić", "Brian Sze-Kai Cheong", "Ken Jin Ooi", "Weili Fu", "Michael D. Adams"],
-    venue: "Under review",
-    category: "project",
-    summary: "A language for expressing work-list algorithms concisely, with explicit control over redundant facts, evaluation order, and phases of computation.",
-    abstract: "Fixed-point-oriented programming simplifies the work-queue algorithms that appear in graph algorithms, static analysis, parsing, and distributed systems. Fixen introduces generalized fact subsumption, rule-instance priorities, and phases of execution. We demonstrate these features through graph-distance algorithms and the composition of static analyses via a reduced product. A formal semantics specifies the language, and benchmarks of the implementation, which compiles to Haskell, show that priorities improve performance by 7× on average, and up to 30×.",
-    topics: ["Fixed-Point-Oriented Programming", "Language design", "Logic programming"],
-    links: [
-      { label: "FPOP white paper", href: "https://arxiv.org/abs/2507.21439" },
-      { label: "ACM SRC paper", href: "https://src.acm.org/binaries/content/assets/src/2026/new-icfp_-g_.pdf" },
-      { label: "Language Documentation", href: "https://fixen-lang.org/" }
     ],
   },
   {
@@ -100,7 +103,7 @@ export const research: ResearchWork[] = [
   {
     id: "trsa",
     title: "Tiered Residual Static Analysis",
-    authors: ["Ken Jin Ooi", "Brian Sze-Kai Cheong", "Yong Qi Foo", "Jie Xiang Neo", "Michael D. Adams"],
+    authors: ["Ken Jin Ooi", "Brian Sze Kai Cheong", "Yong Qi Foo", "Jie Xiang Neo", "Michael D. Adams"],
     venue: "In progress",
     category: "project",
     summary: "Tiers of domains of increasing expressive power without suffering the cost of precise domains at every program point",

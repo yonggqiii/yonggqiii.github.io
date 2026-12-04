@@ -9,11 +9,11 @@ export const news: NewsEntry[] = [
   },
   {
     date: "2026-11-10",
-    content: () => <>Our paper on LR Parsing Is an Abstract Interpretation of LL Parsing has been accepted for publication at POPL 2027.</>,
+    content: () => <>Our paper on <a href="https://doi.org/10.1145/3871755">LR Parsing Is an Abstract Interpretation of LL Parsing</a> has been accepted for publication at POPL 2027.</>,
   },
   {
     date: "2026-10-06",
-    content: () => <>I presented our work on "Class-Dictionary Specialization with Rank-2 Polymorphic Functions" at SPLASH/ISSTA 2026!</>,
+    content: () => <>I presented our work on <a href="https://doi.org/10.1145/3798227">Class-Dictionary Specialization With Rank-2 Polymorphic Functions</a> at SPLASH/ISSTA 2026!</>,
   },
   {
     date: "2026-08-11",
