@@ -34,21 +34,21 @@ export default function Home() {
 
       <section class="home-section" aria-labelledby="selected-research">
         <div class="section-heading">
-          <div><p class="eyebrow"><span class="section-number">01</span>Ideas into papers</p><h2 id="selected-research">Selected research</h2></div>
+          <div><p class="eyebrow"><span class="section-number">01</span>me scients</p><h2 id="selected-research">Latest Publications</h2></div>
           <A href="/research" class="text-link">All research & projects <Icon /></A>
         </div>
-        <For each={research.filter(work => work.category === "publication")}>{work => <Publication work={work} compact />}</For>
+        <For each={research.filter(work => work.category === "publication").slice(0, 3)}>{work => <Publication work={work} compact />}</For>
       </section>
 
       <div class="home-split">
         <section class="home-news" aria-labelledby="latest-news">
-          <div class="section-heading"><div><p class="eyebrow"><span class="section-number">02</span>Along the way</p><h2 id="latest-news">Recently</h2></div></div>
+          <div class="section-heading"><div><p class="eyebrow"><span class="section-number">02</span>news that no one cares about</p><h2 id="latest-news">Recently</h2></div></div>
           <For each={news.slice(0, 4)}>{entry => <NewsItem entry={entry} includeYear />}</For>
           <A href="/news" class="text-link">The news archive <Icon /></A>
         </section>
         <section aria-labelledby="teaching-preview-title">
           <div class="teaching-preview">
-            <p class="eyebrow"><span class="section-number">03</span>In the classroom</p>
+            <p class="eyebrow"><span class="section-number">03</span>professional slides making and yapper</p>
             <h3 id="teaching-preview-title">Making the abstract<br /><em>make sense.</em></h3>
             <p>I teach programming, systems, and the mathematics behind them, connecting foundational ideas to the practice of building software.</p>
             <A href="/teaching#it5100a" class="mini-course"><span>IT5100A</span>Typed Functional Programming</A>
